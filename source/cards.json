@@ -1,0 +1,1602 @@
+[
+ {
+  "word": "underestimate",
+  "zh": "低估",
+  "pos": "v",
+  "ipa": "ˌʌndərˈestɪmeɪt",
+  "en": "Don't underestimate her.",
+  "cn": "别小看她。"
+ },
+ {
+  "word": "undermine",
+  "zh": "削弱；破坏",
+  "pos": "v",
+  "ipa": "ˌʌndərˈmaɪn",
+  "en": "Lies undermine trust.",
+  "cn": "谎言会破坏信任。"
+ },
+ {
+  "word": "undertake",
+  "zh": "承担",
+  "pos": "v",
+  "ipa": "ˌʌndərˈteɪk",
+  "en": "We agreed to undertake the study.",
+  "cn": "我们同意承担这项研究。"
+ },
+ {
+  "word": "modify",
+  "zh": "修改",
+  "pos": "v",
+  "ipa": "ˈmɑːdɪfaɪ",
+  "en": "Can we modify the plan?",
+  "cn": "我们能修改计划吗？"
+ },
+ {
+  "word": "commodity",
+  "zh": "商品",
+  "pos": "n",
+  "ipa": "kəˈmɑːdəti",
+  "en": "Oil is a valuable commodity.",
+  "cn": "石油是贵重商品。"
+ },
+ {
+  "word": "applicable",
+  "zh": "适用的",
+  "pos": "adj",
+  "ipa": "ˈæplɪkəbl",
+  "en": "Is this rule applicable here?",
+  "cn": "这条规则在这里适用吗？"
+ },
+ {
+  "word": "circulation",
+  "zh": "循环；流通",
+  "pos": "n",
+  "ipa": "ˌsɜːrkjəˈleɪʃən",
+  "en": "Walking improves circulation.",
+  "cn": "散步能促进血液循环。"
+ },
+ {
+  "word": "contract",
+  "zh": "合同",
+  "pos": "n",
+  "ipa": "ˈkɑːntrækt",
+  "en": "Read the contract carefully.",
+  "cn": "仔细阅读合同。"
+ },
+ {
+  "word": "retract",
+  "zh": "撤回",
+  "pos": "v",
+  "ipa": "rɪˈtrækt",
+  "en": "I retract my statement.",
+  "cn": "我收回我的话。"
+ },
+ {
+  "word": "subtract",
+  "zh": "减去",
+  "pos": "v",
+  "ipa": "səbˈtrækt",
+  "en": "Subtract three from ten.",
+  "cn": "从十里减去三。"
+ },
+ {
+  "word": "retreat",
+  "zh": "撤退",
+  "pos": "v",
+  "ipa": "rɪˈtriːt",
+  "en": "We had to retreat.",
+  "cn": "我们只好撤退。"
+ },
+ {
+  "word": "treaty",
+  "zh": "条约",
+  "pos": "n",
+  "ipa": "ˈtriːti",
+  "en": "Both sides signed the treaty.",
+  "cn": "双方签署了条约。"
+ },
+ {
+  "word": "convey",
+  "zh": "传达",
+  "pos": "v",
+  "ipa": "kənˈveɪ",
+  "en": "What does this image convey?",
+  "cn": "这幅图传达了什么？"
+ },
+ {
+  "word": "approve",
+  "zh": "赞成；批准",
+  "pos": "v",
+  "ipa": "əˈpruːv",
+  "en": "I approve of your choice.",
+  "cn": "我赞成你的选择。"
+ },
+ {
+  "word": "cape",
+  "zh": "披肩；海角",
+  "pos": "n",
+  "ipa": "keɪp",
+  "en": "She wore a red cape.",
+  "cn": "她披着红斗篷。"
+ },
+ {
+  "word": "caption",
+  "zh": "图片说明",
+  "pos": "n",
+  "ipa": "ˈkæpʃən",
+  "en": "Write a caption for this photo.",
+  "cn": "给这张照片配段文字。"
+ },
+ {
+  "word": "cabinet",
+  "zh": "储物柜；内阁",
+  "pos": "n",
+  "ipa": "ˈkæbɪnət",
+  "en": "The mugs are in the cabinet.",
+  "cn": "杯子在柜子里。"
+ },
+ {
+  "word": "catalog",
+  "zh": "目录",
+  "pos": "n",
+  "ipa": "ˈkætəlɔːɡ",
+  "en": "Check the library catalog.",
+  "cn": "查一下图书馆的目录。"
+ },
+ {
+  "word": "porter",
+  "zh": "搬运工",
+  "pos": "n",
+  "ipa": "ˈpɔːrtər",
+  "en": "The porter took our bags.",
+  "cn": "搬运工接过了我们的行李。"
+ },
+ {
+  "word": "portable",
+  "zh": "便携的",
+  "pos": "adj",
+  "ipa": "ˈpɔːrtəbl",
+  "en": "Bring a portable charger.",
+  "cn": "带上充电宝。"
+ },
+ {
+  "word": "assemble",
+  "zh": "组装；集合",
+  "pos": "v",
+  "ipa": "əˈsembl",
+  "en": "Let's assemble the desk.",
+  "cn": "我们来组装书桌吧。"
+ },
+ {
+  "word": "resemble",
+  "zh": "像",
+  "pos": "v",
+  "ipa": "rɪˈzembl",
+  "en": "You resemble your mother.",
+  "cn": "你长得像你妈妈。"
+ },
+ {
+  "word": "transparent",
+  "zh": "透明的",
+  "pos": "adj",
+  "ipa": "trænsˈpærənt",
+  "en": "The lid is transparent.",
+  "cn": "盖子是透明的。"
+ },
+ {
+  "word": "progressive",
+  "zh": "进步的；逐步的",
+  "pos": "adj",
+  "ipa": "prəˈɡresɪv",
+  "en": "They support progressive policies.",
+  "cn": "他们支持进步的政策。"
+ },
+ {
+  "word": "congress",
+  "zh": "国会；代表大会",
+  "pos": "n",
+  "ipa": "ˈkɑːŋɡrəs",
+  "en": "Congress passed the bill.",
+  "cn": "国会通过了法案。"
+ },
+ {
+  "word": "notify",
+  "zh": "通知",
+  "pos": "v",
+  "ipa": "ˈnoʊtɪfaɪ",
+  "en": "Please notify me of any changes.",
+  "cn": "如有变动请通知我。"
+ },
+ {
+  "word": "sensible",
+  "zh": "明智的",
+  "pos": "adj",
+  "ipa": "ˈsensəbl",
+  "en": "That's a sensible idea.",
+  "cn": "这个主意很明智。"
+ },
+ {
+  "word": "sensation",
+  "zh": "感觉；轰动",
+  "pos": "n",
+  "ipa": "senˈseɪʃən",
+  "en": "I felt a burning sensation.",
+  "cn": "我感到一阵灼痛。"
+ },
+ {
+  "word": "consensus",
+  "zh": "共识",
+  "pos": "n",
+  "ipa": "kənˈsensəs",
+  "en": "We finally reached a consensus.",
+  "cn": "我们终于达成了共识。"
+ },
+ {
+  "word": "consent",
+  "zh": "同意",
+  "pos": "n",
+  "ipa": "kənˈsent",
+  "en": "You need parental consent.",
+  "cn": "你需要得到家长同意。"
+ },
+ {
+  "word": "resent",
+  "zh": "对……感到气愤",
+  "pos": "v",
+  "ipa": "rɪˈzent",
+  "en": "I resent being ignored.",
+  "cn": "被人无视让我很不爽。"
+ },
+ {
+  "word": "amid",
+  "zh": "在……之中",
+  "pos": "prep",
+  "ipa": "əˈmɪd",
+  "en": "She stayed calm amid the chaos.",
+  "cn": "混乱中她依然冷静。"
+ },
+ {
+  "word": "intermediate",
+  "zh": "中级的",
+  "pos": "adj",
+  "ipa": "ˌɪntərˈmiːdiət",
+  "en": "Take an intermediate course.",
+  "cn": "选一门中级课程吧。"
+ },
+ {
+  "word": "counter",
+  "zh": "反驳；抵消",
+  "pos": "v",
+  "ipa": "ˈkaʊntər",
+  "en": "How can we counter that argument?",
+  "cn": "我们该如何反驳那个观点？"
+ },
+ {
+  "word": "counterpart",
+  "zh": "职位相当的人",
+  "pos": "n",
+  "ipa": "ˈkaʊntərpɑːrt",
+  "en": "She met her French counterpart.",
+  "cn": "她会见了法方同级官员。"
+ },
+ {
+  "word": "contradict",
+  "zh": "与……矛盾",
+  "pos": "v",
+  "ipa": "ˌkɑːntrəˈdɪkt",
+  "en": "The results contradict our theory.",
+  "cn": "结果与我们的理论相矛盾。"
+ },
+ {
+  "word": "contrary",
+  "zh": "相反的",
+  "pos": "adj",
+  "ipa": "ˈkɑːntreri",
+  "en": "We hold contrary views.",
+  "cn": "我们持相反的看法。"
+ },
+ {
+  "word": "contrast",
+  "zh": "对比",
+  "pos": "n",
+  "ipa": "ˈkɑːntræst",
+  "en": "The contrast is striking.",
+  "cn": "对比很鲜明。"
+ },
+ {
+  "word": "controversy",
+  "zh": "争议",
+  "pos": "n",
+  "ipa": "ˈkɑːntrəvɜːrsi",
+  "en": "The decision sparked controversy.",
+  "cn": "这个决定引发了争议。"
+ },
+ {
+  "word": "infrastructure",
+  "zh": "基础设施",
+  "pos": "n",
+  "ipa": "ˈɪnfrəstrʌktʃər",
+  "en": "We need better infrastructure.",
+  "cn": "我们需要更好的基础设施。"
+ },
+ {
+  "word": "destruction",
+  "zh": "破坏",
+  "pos": "n",
+  "ipa": "dɪˈstrʌkʃən",
+  "en": "The storm caused widespread destruction.",
+  "cn": "暴风雨造成大范围破坏。"
+ },
+ {
+  "word": "instruction",
+  "zh": "指示；指导",
+  "pos": "n",
+  "ipa": "ɪnˈstrʌkʃən",
+  "en": "Follow each instruction carefully.",
+  "cn": "认真执行每条指示。"
+ },
+ {
+  "word": "dispute",
+  "zh": "争端",
+  "pos": "n",
+  "ipa": "dɪˈspjuːt",
+  "en": "They settled the dispute.",
+  "cn": "他们解决了争端。"
+ },
+ {
+  "word": "deputy",
+  "zh": "副手",
+  "pos": "n",
+  "ipa": "ˈdepjəti",
+  "en": "My deputy will attend.",
+  "cn": "我的副手会出席。"
+ },
+ {
+  "word": "omit",
+  "zh": "省略",
+  "pos": "v",
+  "ipa": "oʊˈmɪt",
+  "en": "Don't omit any details.",
+  "cn": "不要遗漏任何细节。"
+ },
+ {
+  "word": "embassy",
+  "zh": "大使馆",
+  "pos": "n",
+  "ipa": "ˈembəsi",
+  "en": "Call the embassy.",
+  "cn": "给大使馆打电话。"
+ },
+ {
+  "word": "compact",
+  "zh": "紧凑的",
+  "pos": "adj",
+  "ipa": "kəmˈpækt",
+  "en": "We rented a compact car.",
+  "cn": "我们租了辆小型汽车。"
+ },
+ {
+  "word": "suicide",
+  "zh": "自杀",
+  "pos": "n",
+  "ipa": "ˈsuːɪsaɪd",
+  "en": "The campaign focuses on suicide prevention.",
+  "cn": "这项活动关注自杀预防。"
+ },
+ {
+  "word": "precision",
+  "zh": "精确度",
+  "pos": "n",
+  "ipa": "prɪˈsɪʒən",
+  "en": "This work requires precision.",
+  "cn": "这项工作要求精确。"
+ },
+ {
+  "word": "implement",
+  "zh": "实施",
+  "pos": "v",
+  "ipa": "ˈɪmplɪment",
+  "en": "We need to implement the plan.",
+  "cn": "我们需要落实计划。"
+ },
+ {
+  "word": "supplement",
+  "zh": "补充",
+  "pos": "v",
+  "ipa": "ˈsʌplɪment",
+  "en": "I tutor to supplement my income.",
+  "cn": "我做家教补贴收入。"
+ },
+ {
+  "word": "revolt",
+  "zh": "反抗；起义",
+  "pos": "n",
+  "ipa": "rɪˈvoʊlt",
+  "en": "The tax sparked a revolt.",
+  "cn": "这项税收引发了起义。"
+ },
+ {
+  "word": "revolve",
+  "zh": "旋转；围绕",
+  "pos": "v",
+  "ipa": "rɪˈvɑːlv",
+  "en": "Planets revolve around the sun.",
+  "cn": "行星绕太阳公转。"
+ },
+ {
+  "word": "involved",
+  "zh": "参与的；卷入的",
+  "pos": "adj",
+  "ipa": "ɪnˈvɑːlvd",
+  "en": "Who else was involved?",
+  "cn": "还有谁参与了？"
+ },
+ {
+  "word": "partial",
+  "zh": "部分的",
+  "pos": "adj",
+  "ipa": "ˈpɑːrʃəl",
+  "en": "They offered a partial refund.",
+  "cn": "他们愿意退还部分款项。"
+ },
+ {
+  "word": "particle",
+  "zh": "微粒",
+  "pos": "n",
+  "ipa": "ˈpɑːrtɪkl",
+  "en": "A dust particle caught the light.",
+  "cn": "一粒灰尘在光中闪烁。"
+ },
+ {
+  "word": "portion",
+  "zh": "一部分；一份",
+  "pos": "n",
+  "ipa": "ˈpɔːrʃən",
+  "en": "Save a portion for me.",
+  "cn": "给我留一份。"
+ },
+ {
+  "word": "proportion",
+  "zh": "比例",
+  "pos": "n",
+  "ipa": "prəˈpɔːrʃən",
+  "en": "What proportion of students work?",
+  "cn": "有多大比例的学生在打工？"
+ },
+ {
+  "word": "flexibility",
+  "zh": "灵活性",
+  "pos": "n",
+  "ipa": "ˌfleksəˈbɪləti",
+  "en": "This job offers flexibility.",
+  "cn": "这份工作很灵活。"
+ },
+ {
+  "word": "vision",
+  "zh": "视力；愿景",
+  "pos": "n",
+  "ipa": "ˈvɪʒən",
+  "en": "My vision is blurry.",
+  "cn": "我看东西很模糊。"
+ },
+ {
+  "word": "supervise",
+  "zh": "监督",
+  "pos": "v",
+  "ipa": "ˈsuːpərvaɪz",
+  "en": "Can you supervise the exam?",
+  "cn": "你能监考吗？"
+ },
+ {
+  "word": "devise",
+  "zh": "设计；想出",
+  "pos": "v",
+  "ipa": "dɪˈvaɪz",
+  "en": "Let's devise a better method.",
+  "cn": "我们想个更好的办法吧。"
+ },
+ {
+  "word": "device",
+  "zh": "设备",
+  "pos": "n",
+  "ipa": "dɪˈvaɪs",
+  "en": "Restart your device.",
+  "cn": "重启你的设备。"
+ },
+ {
+  "word": "evident",
+  "zh": "明显的",
+  "pos": "adj",
+  "ipa": "ˈevɪdənt",
+  "en": "Her relief was evident.",
+  "cn": "看得出她松了口气。"
+ },
+ {
+  "word": "provision",
+  "zh": "提供；条款",
+  "pos": "n",
+  "ipa": "prəˈvɪʒən",
+  "en": "The contract includes a new provision.",
+  "cn": "合同里增加了一项条款。"
+ },
+ {
+  "word": "wit",
+  "zh": "机智；风趣",
+  "pos": "n",
+  "ipa": "wɪt",
+  "en": "I love her dry wit.",
+  "cn": "我喜欢她的冷幽默。"
+ },
+ {
+  "word": "commit",
+  "zh": "犯；投入",
+  "pos": "v",
+  "ipa": "kəˈmɪt",
+  "en": "Can you commit more time?",
+  "cn": "你能投入更多时间吗？"
+ },
+ {
+  "word": "considerable",
+  "zh": "相当大的",
+  "pos": "adj",
+  "ipa": "kənˈsɪdərəbl",
+  "en": "We made considerable progress.",
+  "cn": "我们取得了很大进展。"
+ },
+ {
+  "word": "considerate",
+  "zh": "体贴的",
+  "pos": "adj",
+  "ipa": "kənˈsɪdərət",
+  "en": "That's very considerate of you.",
+  "cn": "你真体贴。"
+ },
+ {
+  "word": "vanish",
+  "zh": "消失",
+  "pos": "v",
+  "ipa": "ˈvænɪʃ",
+  "en": "We watched the ship vanish.",
+  "cn": "我们看着船消失在远处。"
+ },
+ {
+  "word": "vacant",
+  "zh": "空着的",
+  "pos": "adj",
+  "ipa": "ˈveɪkənt",
+  "en": "Is this seat vacant?",
+  "cn": "这个座位空着吗？"
+ },
+ {
+  "word": "vacuum",
+  "zh": "真空；吸尘器",
+  "pos": "n",
+  "ipa": "ˈvækjuːm",
+  "en": "Sound cannot travel through a vacuum.",
+  "cn": "声音无法在真空中传播。"
+ },
+ {
+  "word": "disorder",
+  "zh": "混乱；疾病",
+  "pos": "n",
+  "ipa": "dɪsˈɔːrdər",
+  "en": "The room was in disorder.",
+  "cn": "房间里一片狼藉。"
+ },
+ {
+  "word": "coordinate",
+  "zh": "协调",
+  "pos": "v",
+  "ipa": "koʊˈɔːrdɪneɪt",
+  "en": "Let's coordinate our schedules.",
+  "cn": "我们协调一下日程吧。"
+ },
+ {
+  "word": "specific",
+  "zh": "具体的；特定的",
+  "pos": "adj",
+  "ipa": "spəˈsɪfɪk",
+  "en": "Could you be more specific?",
+  "cn": "你能说得具体点吗？"
+ },
+ {
+  "word": "specimen",
+  "zh": "标本；样本",
+  "pos": "n",
+  "ipa": "ˈspesɪmən",
+  "en": "Label each specimen.",
+  "cn": "给每份标本贴上标签。"
+ },
+ {
+  "word": "sticky",
+  "zh": "黏的",
+  "pos": "adj",
+  "ipa": "ˈstɪki",
+  "en": "My hands are sticky.",
+  "cn": "我的手黏糊糊的。"
+ },
+ {
+  "word": "stick",
+  "zh": "棍子",
+  "pos": "n",
+  "ipa": "stɪk",
+  "en": "The dog fetched a stick.",
+  "cn": "狗叼回了一根木棍。"
+ },
+ {
+  "word": "stake",
+  "zh": "利害关系；股份",
+  "pos": "n",
+  "ipa": "steɪk",
+  "en": "She owns a stake in the company.",
+  "cn": "她持有这家公司的股份。"
+ },
+ {
+  "word": "stock",
+  "zh": "库存；股票",
+  "pos": "n",
+  "ipa": "stɑːk",
+  "en": "Is it in stock?",
+  "cn": "还有现货吗？"
+ },
+ {
+  "word": "productivity",
+  "zh": "生产率",
+  "pos": "n",
+  "ipa": "ˌproʊdʌkˈtɪvəti",
+  "en": "Breaks can boost productivity.",
+  "cn": "休息能提高工作效率。"
+ },
+ {
+  "word": "adequate",
+  "zh": "足够的",
+  "pos": "adj",
+  "ipa": "ˈædɪkwət",
+  "en": "We have adequate supplies.",
+  "cn": "我们有充足的物资。"
+ },
+ {
+  "word": "equate",
+  "zh": "把……等同于",
+  "pos": "v",
+  "ipa": "ɪˈkweɪt",
+  "en": "Don't equate money with happiness.",
+  "cn": "别把金钱等同于幸福。"
+ },
+ {
+  "word": "resume",
+  "zh": "恢复；继续",
+  "pos": "v",
+  "ipa": "rɪˈzuːm",
+  "en": "Classes resume tomorrow.",
+  "cn": "明天复课。"
+ },
+ {
+  "word": "assume",
+  "zh": "假定；承担",
+  "pos": "v",
+  "ipa": "əˈsuːm",
+  "en": "I assume you're ready.",
+  "cn": "我想你已经准备好了。"
+ },
+ {
+  "word": "consume",
+  "zh": "消耗；吃",
+  "pos": "v",
+  "ipa": "kənˈsuːm",
+  "en": "Old refrigerators consume more power.",
+  "cn": "老冰箱更耗电。"
+ },
+ {
+  "word": "respective",
+  "zh": "各自的",
+  "pos": "adj",
+  "ipa": "rɪˈspektɪv",
+  "en": "We returned to our respective rooms.",
+  "cn": "我们各自回了房间。"
+ },
+ {
+  "word": "spectacle",
+  "zh": "壮观的景象",
+  "pos": "n",
+  "ipa": "ˈspektəkl",
+  "en": "The fireworks were quite a spectacle.",
+  "cn": "烟花非常壮观。"
+ },
+ {
+  "word": "perspective",
+  "zh": "视角；观点",
+  "pos": "n",
+  "ipa": "pərˈspektɪv",
+  "en": "Travel changed my perspective.",
+  "cn": "旅行改变了我的看法。"
+ },
+ {
+  "word": "invariably",
+  "zh": "总是",
+  "pos": "adv",
+  "ipa": "ɪnˈveriəbli",
+  "en": "He is invariably polite.",
+  "cn": "他总是彬彬有礼。"
+ },
+ {
+  "word": "cognitive",
+  "zh": "认知的",
+  "pos": "adj",
+  "ipa": "ˈkɑːɡnətɪv",
+  "en": "Sleep affects cognitive function.",
+  "cn": "睡眠影响认知功能。"
+ },
+ {
+  "word": "intimate",
+  "zh": "亲密的",
+  "pos": "adj",
+  "ipa": "ˈɪntɪmət",
+  "en": "They are intimate friends.",
+  "cn": "他们是挚友。"
+ },
+ {
+  "word": "outlet",
+  "zh": "出口；插座",
+  "pos": "n",
+  "ipa": "ˈaʊtlet",
+  "en": "Is there an outlet nearby?",
+  "cn": "附近有插座吗？"
+ },
+ {
+  "word": "outlook",
+  "zh": "前景；看法",
+  "pos": "n",
+  "ipa": "ˈaʊtlʊk",
+  "en": "The outlook is promising.",
+  "cn": "前景很好。"
+ },
+ {
+  "word": "persist",
+  "zh": "坚持；持续",
+  "pos": "v",
+  "ipa": "pərˈsɪst",
+  "en": "If symptoms persist, seek help.",
+  "cn": "如果症状持续，请寻求帮助。"
+ },
+ {
+  "word": "resistance",
+  "zh": "抵抗；阻力",
+  "pos": "n",
+  "ipa": "rɪˈzɪstəns",
+  "en": "The proposal met strong resistance.",
+  "cn": "提案遭到了强烈反对。"
+ },
+ {
+  "word": "eliminate",
+  "zh": "消除；淘汰",
+  "pos": "v",
+  "ipa": "ɪˈlɪmɪneɪt",
+  "en": "We must eliminate waste.",
+  "cn": "我们必须杜绝浪费。"
+ },
+ {
+  "word": "preliminary",
+  "zh": "初步的",
+  "pos": "adj",
+  "ipa": "prɪˈlɪməneri",
+  "en": "The preliminary results look promising.",
+  "cn": "初步结果令人鼓舞。"
+ },
+ {
+  "word": "outlet",
+  "zh": "出口；专卖店；插座",
+  "pos": "n",
+  "ipa": "ˈaʊtlet",
+  "en": "Try another outlet.",
+  "cn": "换个插座试试。"
+ },
+ {
+  "word": "setting",
+  "zh": "背景；设置",
+  "pos": "n",
+  "ipa": "ˈsetɪŋ",
+  "en": "The village is a perfect setting for a film.",
+  "cn": "这村子很适合作为电影背景。"
+ },
+ {
+  "word": "terrific",
+  "zh": "极好的",
+  "pos": "adj",
+  "ipa": "təˈrɪfɪk",
+  "en": "You did a terrific job.",
+  "cn": "你干得漂亮。"
+ },
+ {
+  "word": "territory",
+  "zh": "领土；地盘",
+  "pos": "n",
+  "ipa": "ˈterətɔːri",
+  "en": "Cats defend their territory.",
+  "cn": "猫会保卫自己的地盘。"
+ },
+ {
+  "word": "retain",
+  "zh": "保留；保持",
+  "pos": "v",
+  "ipa": "rɪˈteɪn",
+  "en": "These walls retain heat.",
+  "cn": "这些墙能保温。"
+ },
+ {
+  "word": "retention",
+  "zh": "保留；记忆力",
+  "pos": "n",
+  "ipa": "rɪˈtenʃən",
+  "en": "Sleep improves memory retention.",
+  "cn": "睡眠有助于巩固记忆。"
+ },
+ {
+  "word": "sacrifice",
+  "zh": "牺牲",
+  "pos": "n",
+  "ipa": "ˈsækrɪfaɪs",
+  "en": "It was a huge sacrifice.",
+  "cn": "这是个巨大的牺牲。"
+ },
+ {
+  "word": "liable",
+  "zh": "负有法律责任的；易于……的",
+  "pos": "adj",
+  "ipa": "ˈlaɪəbl",
+  "en": "Who is liable for the damage?",
+  "cn": "谁应对损失负责？"
+ },
+ {
+  "word": "oblige",
+  "zh": "迫使；帮忙",
+  "pos": "v",
+  "ipa": "əˈblaɪdʒ",
+  "en": "The rules oblige us to report it.",
+  "cn": "规定要求我们上报此事。"
+ },
+ {
+  "word": "obligation",
+  "zh": "义务；责任",
+  "pos": "n",
+  "ipa": "ˌɑːblɪˈɡeɪʃən",
+  "en": "You have no obligation to stay.",
+  "cn": "你没有义务留下。"
+ },
+ {
+  "word": "prisoner",
+  "zh": "囚犯",
+  "pos": "n",
+  "ipa": "ˈprɪzənər",
+  "en": "The prisoner was released.",
+  "cn": "囚犯获释了。"
+ },
+ {
+  "word": "enterprise",
+  "zh": "企业；事业",
+  "pos": "n",
+  "ipa": "ˈentərpraɪz",
+  "en": "She runs a small enterprise.",
+  "cn": "她经营着一家小企业。"
+ },
+ {
+  "word": "incline",
+  "zh": "倾向于；倾斜",
+  "pos": "v",
+  "ipa": "ɪnˈklaɪn",
+  "en": "I incline to agree.",
+  "cn": "我倾向于赞同。"
+ },
+ {
+  "word": "carpenter",
+  "zh": "木匠",
+  "pos": "n",
+  "ipa": "ˈkɑːrpəntər",
+  "en": "My dad is a carpenter.",
+  "cn": "我爸爸是木匠。"
+ },
+ {
+  "word": "caravan",
+  "zh": "旅行拖车；车队",
+  "pos": "n",
+  "ipa": "ˈkærəvæn",
+  "en": "They rented a caravan.",
+  "cn": "他们租了一辆旅行拖车。"
+ },
+ {
+  "word": "van",
+  "zh": "厢式货车",
+  "pos": "n",
+  "ipa": "væn",
+  "en": "We loaded the van.",
+  "cn": "我们把货装上了厢式货车。"
+ },
+ {
+  "word": "cargo",
+  "zh": "货物",
+  "pos": "n",
+  "ipa": "ˈkɑːrɡoʊ",
+  "en": "The ship carried precious cargo.",
+  "cn": "船上载着贵重货物。"
+ },
+ {
+  "word": "valid",
+  "zh": "有效的；合理的",
+  "pos": "adj",
+  "ipa": "ˈvælɪd",
+  "en": "Is my ticket still valid?",
+  "cn": "我的票还有效吗？"
+ },
+ {
+  "word": "invalid",
+  "zh": "无效的",
+  "pos": "adj",
+  "ipa": "ɪnˈvælɪd",
+  "en": "The code is invalid.",
+  "cn": "代码无效。"
+ },
+ {
+  "word": "prevail",
+  "zh": "盛行；占上风",
+  "pos": "v",
+  "ipa": "prɪˈveɪl",
+  "en": "Common sense will prevail.",
+  "cn": "常识终将占上风。"
+ },
+ {
+  "word": "correspond",
+  "zh": "相符；通信",
+  "pos": "v",
+  "ipa": "ˌkɔːrəˈspɑːnd",
+  "en": "The figures don't correspond.",
+  "cn": "这些数字对不上。"
+ },
+ {
+  "word": "sponsor",
+  "zh": "赞助；赞助商",
+  "pos": "n",
+  "ipa": "ˈspɑːnsər",
+  "en": "We need a sponsor.",
+  "cn": "我们需要一个赞助商。"
+ },
+ {
+  "word": "spontaneous",
+  "zh": "自发的；自然的",
+  "pos": "adj",
+  "ipa": "spɑːnˈteɪniəs",
+  "en": "It was a spontaneous decision.",
+  "cn": "那是个临时起意的决定。"
+ },
+ {
+  "word": "motivate",
+  "zh": "激励",
+  "pos": "v",
+  "ipa": "ˈmoʊtɪveɪt",
+  "en": "Small wins motivate me.",
+  "cn": "小小的成功能激励我。"
+ },
+ {
+  "word": "diplomatic",
+  "zh": "外交的；圆滑的",
+  "pos": "adj",
+  "ipa": "ˌdɪpləˈmætɪk",
+  "en": "They restored diplomatic ties.",
+  "cn": "他们恢复了外交关系。"
+ },
+ {
+  "word": "tribute",
+  "zh": "致敬；贡品",
+  "pos": "n",
+  "ipa": "ˈtrɪbjuːt",
+  "en": "We paid tribute to our teachers.",
+  "cn": "我们向老师们致敬。"
+ },
+ {
+  "word": "attribute",
+  "zh": "把……归因于；属性",
+  "pos": "v",
+  "ipa": "əˈtrɪbjuːt",
+  "en": "I attribute my success to practice.",
+  "cn": "我把成功归功于练习。"
+ },
+ {
+  "word": "recipient",
+  "zh": "接收者；获奖者",
+  "pos": "n",
+  "ipa": "rɪˈsɪpiənt",
+  "en": "Check the recipient before sending.",
+  "cn": "发送前核对收件人。"
+ },
+ {
+  "word": "conceive",
+  "zh": "构想；想象",
+  "pos": "v",
+  "ipa": "kənˈsiːv",
+  "en": "I can't conceive of life without music.",
+  "cn": "我无法想象没有音乐的生活。"
+ },
+ {
+  "word": "concept",
+  "zh": "概念",
+  "pos": "n",
+  "ipa": "ˈkɑːnsept",
+  "en": "It's a simple concept.",
+  "cn": "这是个简单的概念。"
+ },
+ {
+  "word": "deceive",
+  "zh": "欺骗",
+  "pos": "v",
+  "ipa": "dɪˈsiːv",
+  "en": "Don't deceive yourself.",
+  "cn": "别自欺欺人。"
+ },
+ {
+  "word": "deception",
+  "zh": "欺骗",
+  "pos": "n",
+  "ipa": "dɪˈsepʃən",
+  "en": "The plan relied on deception.",
+  "cn": "这个计划靠的是欺骗。"
+ },
+ {
+  "word": "perceive",
+  "zh": "察觉；认为",
+  "pos": "v",
+  "ipa": "pərˈsiːv",
+  "en": "We perceive colors differently.",
+  "cn": "我们对颜色的感知不同。"
+ },
+ {
+  "word": "perception",
+  "zh": "感知；看法",
+  "pos": "n",
+  "ipa": "pərˈsepʃən",
+  "en": "Public perception has changed.",
+  "cn": "公众的看法变了。"
+ },
+ {
+  "word": "commentator",
+  "zh": "解说员；评论员",
+  "pos": "n",
+  "ipa": "ˈkɑːmənteɪtər",
+  "en": "He's a sports commentator.",
+  "cn": "他是体育解说员。"
+ },
+ {
+  "word": "imaginary",
+  "zh": "想象中的；虚构的",
+  "pos": "adj",
+  "ipa": "ɪˈmædʒəneri",
+  "en": "She has an imaginary friend.",
+  "cn": "她有一个想象中的朋友。"
+ },
+ {
+  "word": "transact",
+  "zh": "办理；交易",
+  "pos": "v",
+  "ipa": "trænˈzækt",
+  "en": "We transact business online.",
+  "cn": "我们在网上做生意。"
+ },
+ {
+  "word": "signify",
+  "zh": "意味着；表示",
+  "pos": "v",
+  "ipa": "ˈsɪɡnɪfaɪ",
+  "en": "What does this symbol signify?",
+  "cn": "这个符号代表什么？"
+ },
+ {
+  "word": "resign",
+  "zh": "辞职",
+  "pos": "v",
+  "ipa": "rɪˈzaɪn",
+  "en": "He decided to resign.",
+  "cn": "他决定辞职。"
+ },
+ {
+  "word": "conform",
+  "zh": "遵守；符合",
+  "pos": "v",
+  "ipa": "kənˈfɔːrm",
+  "en": "Products must conform to safety standards.",
+  "cn": "产品必须符合安全标准。"
+ },
+ {
+  "word": "formation",
+  "zh": "形成；队形",
+  "pos": "n",
+  "ipa": "fɔːrˈmeɪʃən",
+  "en": "Birds flew in formation.",
+  "cn": "鸟儿列队飞行。"
+ },
+ {
+  "word": "formulate",
+  "zh": "制定；明确表达",
+  "pos": "v",
+  "ipa": "ˈfɔːrmjəleɪt",
+  "en": "Let's formulate a plan.",
+  "cn": "我们制定个计划吧。"
+ },
+ {
+  "word": "counsel",
+  "zh": "建议；律师",
+  "pos": "n",
+  "ipa": "ˈkaʊnsəl",
+  "en": "I sought her counsel.",
+  "cn": "我向她征求意见。"
+ },
+ {
+  "word": "intact",
+  "zh": "完好无损的",
+  "pos": "adj",
+  "ipa": "ɪnˈtækt",
+  "en": "The vase arrived intact.",
+  "cn": "花瓶送到时完好无损。"
+ },
+ {
+  "word": "contagion",
+  "zh": "传染；蔓延",
+  "pos": "n",
+  "ipa": "kənˈteɪdʒən",
+  "en": "They feared contagion.",
+  "cn": "他们担心被传染。"
+ },
+ {
+  "word": "integrate",
+  "zh": "整合；融入",
+  "pos": "v",
+  "ipa": "ˈɪntɪɡreɪt",
+  "en": "We integrate art into science lessons.",
+  "cn": "我们把艺术融入科学课。"
+ },
+ {
+  "word": "integrity",
+  "zh": "正直；完整性",
+  "pos": "n",
+  "ipa": "ɪnˈteɡrəti",
+  "en": "I admire her integrity.",
+  "cn": "我敬佩她的正直。"
+ },
+ {
+  "word": "terminal",
+  "zh": "终端；航站楼",
+  "pos": "n",
+  "ipa": "ˈtɜːrmɪnəl",
+  "en": "Which terminal do we need?",
+  "cn": "我们该去哪个航站楼？"
+ },
+ {
+  "word": "terminate",
+  "zh": "终止；结束",
+  "pos": "v",
+  "ipa": "ˈtɜːrmɪneɪt",
+  "en": "Either party may terminate the contract.",
+  "cn": "任何一方都可以终止合同。"
+ },
+ {
+  "word": "implication",
+  "zh": "可能的影响；言外之意",
+  "pos": "n",
+  "ipa": "ˌɪmplɪˈkeɪʃən",
+  "en": "I understood the implication.",
+  "cn": "我听懂了弦外之音。"
+ },
+ {
+  "word": "implicit",
+  "zh": "含蓄的；隐含的",
+  "pos": "adj",
+  "ipa": "ɪmˈplɪsɪt",
+  "en": "There was an implicit agreement.",
+  "cn": "双方有默契。"
+ },
+ {
+  "word": "explicate",
+  "zh": "详细解释",
+  "pos": "v",
+  "ipa": "ˈeksplɪkeɪt",
+  "en": "Can you explicate this passage?",
+  "cn": "你能详解这段文字吗？"
+ },
+ {
+  "word": "implicit",
+  "zh": "含蓄的；隐含的",
+  "pos": "adj",
+  "ipa": "ɪmˈplɪsɪt",
+  "en": "The criticism was implicit.",
+  "cn": "批评很含蓄。"
+ },
+ {
+  "word": "explicate",
+  "zh": "详细解释",
+  "pos": "v",
+  "ipa": "ˈeksplɪkeɪt",
+  "en": "Scholars still explicate this poem.",
+  "cn": "学者们至今仍在解读这首诗。"
+ },
+ {
+  "word": "explication",
+  "zh": "详细解释；阐释",
+  "pos": "n",
+  "ipa": "ˌeksplɪˈkeɪʃən",
+  "en": "Her explication clarified the text.",
+  "cn": "她的阐释让原文更易懂。"
+ },
+ {
+  "word": "explicit",
+  "zh": "明确的；直白的",
+  "pos": "adj",
+  "ipa": "ɪkˈsplɪsɪt",
+  "en": "We need explicit permission.",
+  "cn": "我们需要明确许可。"
+ },
+ {
+  "word": "simplicity",
+  "zh": "简单；简洁",
+  "pos": "n",
+  "ipa": "sɪmˈplɪsəti",
+  "en": "I love its simplicity.",
+  "cn": "我喜欢它的简洁。"
+ },
+ {
+  "word": "strain",
+  "zh": "压力；拉伤",
+  "pos": "n",
+  "ipa": "streɪn",
+  "en": "She's under considerable strain.",
+  "cn": "她承受着很大压力。"
+ },
+ {
+  "word": "constraint",
+  "zh": "限制；约束",
+  "pos": "n",
+  "ipa": "kənˈstreɪnt",
+  "en": "Time is our biggest constraint.",
+  "cn": "时间是我们最大的限制。"
+ },
+ {
+  "word": "restrain",
+  "zh": "制止；克制",
+  "pos": "v",
+  "ipa": "rɪˈstreɪn",
+  "en": "I couldn't restrain my laughter.",
+  "cn": "我忍不住笑了。"
+ },
+ {
+  "word": "strict",
+  "zh": "严格的",
+  "pos": "adj",
+  "ipa": "strɪkt",
+  "en": "Our teacher is strict but fair.",
+  "cn": "我们老师严格但公正。"
+ },
+ {
+  "word": "regulation",
+  "zh": "规定；管理",
+  "pos": "n",
+  "ipa": "ˌreɡjəˈleɪʃən",
+  "en": "A new regulation takes effect today.",
+  "cn": "一项新规定今天生效。"
+ },
+ {
+  "word": "regal",
+  "zh": "帝王般的；威严的",
+  "pos": "adj",
+  "ipa": "ˈriːɡəl",
+  "en": "She looked regal in purple.",
+  "cn": "她穿紫色显得很有皇家气派。"
+ },
+ {
+  "word": "realm",
+  "zh": "领域；王国",
+  "pos": "n",
+  "ipa": "relm",
+  "en": "This falls within the realm of science.",
+  "cn": "这属于科学范畴。"
+ },
+ {
+  "word": "convert",
+  "zh": "转换；转变",
+  "pos": "v",
+  "ipa": "kənˈvɜːrt",
+  "en": "Convert miles to kilometers.",
+  "cn": "把英里换算成千米。"
+ },
+ {
+  "word": "converse",
+  "zh": "交谈；相反的事物",
+  "pos": "v",
+  "ipa": "kənˈvɜːrs",
+  "en": "We converse in English.",
+  "cn": "我们用英语交谈。"
+ },
+ {
+  "word": "versus",
+  "zh": "对阵；与……相比",
+  "pos": "prep",
+  "ipa": "ˈvɜːrsəs",
+  "en": "It's Brazil versus Spain tonight.",
+  "cn": "今晚巴西对阵西班牙。"
+ },
+ {
+  "word": "director",
+  "zh": "导演；主管",
+  "pos": "n",
+  "ipa": "dəˈrektər",
+  "en": "The director called for another take.",
+  "cn": "导演要求再拍一遍。"
+ },
+ {
+  "word": "indirect",
+  "zh": "间接的",
+  "pos": "adj",
+  "ipa": "ˌɪndəˈrekt",
+  "en": "We took an indirect route.",
+  "cn": "我们绕了路。"
+ },
+ {
+  "word": "erect",
+  "zh": "竖立；建造",
+  "pos": "v",
+  "ipa": "ɪˈrekt",
+  "en": "They plan to erect a statue.",
+  "cn": "他们计划立一座雕像。"
+ },
+ {
+  "word": "estate",
+  "zh": "房地产；遗产",
+  "pos": "n",
+  "ipa": "ɪˈsteɪt",
+  "en": "She works in real estate.",
+  "cn": "她从事房地产工作。"
+ },
+ {
+  "word": "static",
+  "zh": "静止的；静态的",
+  "pos": "adj",
+  "ipa": "ˈstætɪk",
+  "en": "Prices remained static.",
+  "cn": "价格保持不变。"
+ },
+ {
+  "word": "statute",
+  "zh": "成文法；法规",
+  "pos": "n",
+  "ipa": "ˈstætʃuːt",
+  "en": "The statute protects tenants.",
+  "cn": "这项法规保护租户。"
+ },
+ {
+  "word": "constitute",
+  "zh": "构成；组成",
+  "pos": "v",
+  "ipa": "ˈkɑːnstɪtuːt",
+  "en": "Women constitute half the team.",
+  "cn": "女性占团队的一半。"
+ },
+ {
+  "word": "institute",
+  "zh": "研究所；设立",
+  "pos": "n",
+  "ipa": "ˈɪnstɪtuːt",
+  "en": "She joined a research institute.",
+  "cn": "她进了一家研究所。"
+ },
+ {
+  "word": "humid",
+  "zh": "潮湿的",
+  "pos": "adj",
+  "ipa": "ˈhjuːmɪd",
+  "en": "It's hot and humid today.",
+  "cn": "今天又热又潮。"
+ },
+ {
+  "word": "appoint",
+  "zh": "任命；指定",
+  "pos": "v",
+  "ipa": "əˈpɔɪnt",
+  "en": "We need to appoint a manager.",
+  "cn": "我们需要任命一位经理。"
+ },
+ {
+  "word": "punctual",
+  "zh": "准时的",
+  "pos": "adj",
+  "ipa": "ˈpʌŋktʃuəl",
+  "en": "Please be punctual.",
+  "cn": "请准时到。"
+ },
+ {
+  "word": "abolish",
+  "zh": "废除",
+  "pos": "v",
+  "ipa": "əˈbɑːlɪʃ",
+  "en": "They voted to abolish the tax.",
+  "cn": "他们投票废除了这项税。"
+ },
+ {
+  "word": "convince",
+  "zh": "使确信；说服",
+  "pos": "v",
+  "ipa": "kənˈvɪns",
+  "en": "Can you convince him to stay?",
+  "cn": "你能说服他留下吗？"
+ },
+ {
+  "word": "convict",
+  "zh": "判定……有罪；已决犯",
+  "pos": "v",
+  "ipa": "kənˈvɪkt",
+  "en": "There wasn't enough evidence to convict him.",
+  "cn": "证据不足以给他定罪。"
+ },
+ {
+  "word": "victim",
+  "zh": "受害者",
+  "pos": "n",
+  "ipa": "ˈvɪktɪm",
+  "en": "The victim called the police.",
+  "cn": "受害者报了警。"
+ },
+ {
+  "word": "contend",
+  "zh": "主张；竞争",
+  "pos": "v",
+  "ipa": "kənˈtend",
+  "en": "Some experts contend that it works.",
+  "cn": "一些专家认为这有效。"
+ },
+ {
+  "word": "extent",
+  "zh": "程度；范围",
+  "pos": "n",
+  "ipa": "ɪkˈstent",
+  "en": "I agree to some extent.",
+  "cn": "我在一定程度上赞同。"
+ },
+ {
+  "word": "extensive",
+  "zh": "广泛的；大规模的",
+  "pos": "adj",
+  "ipa": "ɪkˈstensɪv",
+  "en": "The damage was extensive.",
+  "cn": "受损范围很广。"
+ },
+ {
+  "word": "intensive",
+  "zh": "密集的；强化的",
+  "pos": "adj",
+  "ipa": "ɪnˈtensɪv",
+  "en": "I took an intensive course.",
+  "cn": "我上了一门强化课。"
+ },
+ {
+  "word": "tension",
+  "zh": "紧张；张力",
+  "pos": "n",
+  "ipa": "ˈtenʃən",
+  "en": "A joke eased the tension.",
+  "cn": "一个笑话缓和了紧张气氛。"
+ },
+ {
+  "word": "intense",
+  "zh": "强烈的；激烈的",
+  "pos": "adj",
+  "ipa": "ɪnˈtens",
+  "en": "Competition is intense.",
+  "cn": "竞争很激烈。"
+ },
+ {
+  "word": "intensity",
+  "zh": "强度",
+  "pos": "n",
+  "ipa": "ɪnˈtensəti",
+  "en": "The storm gained intensity.",
+  "cn": "暴风雨更猛烈了。"
+ },
+ {
+  "word": "barrel",
+  "zh": "桶；枪管",
+  "pos": "n",
+  "ipa": "ˈbærəl",
+  "en": "We collect rainwater in a barrel.",
+  "cn": "我们用桶收集雨水。"
+ },
+ {
+  "word": "genuine",
+  "zh": "真正的；真诚的",
+  "pos": "adj",
+  "ipa": "ˈdʒenjuɪn",
+  "en": "Is this genuine leather?",
+  "cn": "这是真皮吗？"
+ },
+ {
+  "word": "migrant",
+  "zh": "移民；外来务工者",
+  "pos": "n",
+  "ipa": "ˈmaɪɡrənt",
+  "en": "The farm employs migrant workers.",
+  "cn": "这家农场雇用外来务工人员。"
+ },
+ {
+  "word": "emigrate",
+  "zh": "移居国外",
+  "pos": "v",
+  "ipa": "ˈemɪɡreɪt",
+  "en": "They decided to emigrate to Canada.",
+  "cn": "他们决定移居加拿大。"
+ },
+ {
+  "word": "prescribe",
+  "zh": "开药；规定",
+  "pos": "v",
+  "ipa": "prɪˈskraɪb",
+  "en": "Did the doctor prescribe anything?",
+  "cn": "医生开药了吗？"
+ },
+ {
+  "word": "scrape",
+  "zh": "刮；擦伤",
+  "pos": "v",
+  "ipa": "skreɪp",
+  "en": "Scrape off the old paint.",
+  "cn": "把旧漆刮掉。"
+ },
+ {
+  "word": "literal",
+  "zh": "字面上的",
+  "pos": "adj",
+  "ipa": "ˈlɪtərəl",
+  "en": "What's the literal meaning?",
+  "cn": "字面意思是什么？"
+ },
+ {
+  "word": "manufacture",
+  "zh": "生产；制造",
+  "pos": "v",
+  "ipa": "ˌmænjəˈfæktʃər",
+  "en": "They manufacture car parts.",
+  "cn": "他们生产汽车零件。"
+ },
+ {
+  "word": "facile",
+  "zh": "肤浅的；轻而易举的",
+  "pos": "adj",
+  "ipa": "ˈfæsəl",
+  "en": "That's a facile explanation.",
+  "cn": "这种解释过于简单。"
+ },
+ {
+  "word": "facilitate",
+  "zh": "促进；使便利",
+  "pos": "v",
+  "ipa": "fəˈsɪlɪteɪt",
+  "en": "Pictures facilitate learning.",
+  "cn": "图片有助于学习。"
+ },
+ {
+  "word": "faculty",
+  "zh": "全体教员；院系",
+  "pos": "n",
+  "ipa": "ˈfækəlti",
+  "en": "She joined the faculty last year.",
+  "cn": "她去年加入教师队伍。"
+ },
+ {
+  "word": "facility",
+  "zh": "设施；场所",
+  "pos": "n",
+  "ipa": "fəˈsɪləti",
+  "en": "The new facility opens tomorrow.",
+  "cn": "新设施明天开放。"
+ },
+ {
+  "word": "affection",
+  "zh": "喜爱；关爱",
+  "pos": "n",
+  "ipa": "əˈfekʃən",
+  "en": "He shows affection through cooking.",
+  "cn": "他用做饭表达关爱。"
+ }
+]
