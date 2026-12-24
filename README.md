@@ -1,6 +1,6 @@
 # reciteHub
 
-[打开网站](https://mikelmiller113-oss.github.io/reciteHub/) · [查看源码](./source/)
+[打开网站](https://mikel-recitehub.pages.dev/) · [查看源码](./source/)
 
 猫咪书桌主题的英语闪卡网站。内置 200 张卡片，支持翻面、发音、重点复习和图片识别。学习记录保存在当前浏览器里。
 
@@ -18,7 +18,7 @@ npm run dev
 
 ## 项目结构
 
-- 根目录的 index.html 和 assets 是 GitHub Pages 发布文件。修改源码后需重新构建并更新发布文件。
+- 根目录的 index.html 和 assets 是 Cloudflare Pages 直接上传所需的发布文件。修改源码后需重新构建并更新发布文件。
 - source/main.tsx 管理学习、收藏和导入流程。
 - source/Kitten.tsx 控制猫咪动画。
 - source/cards.json 保存英文、音标、词性、释义及双语例句。
